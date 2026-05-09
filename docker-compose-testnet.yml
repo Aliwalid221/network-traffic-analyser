@@ -1,0 +1,36 @@
+services:
+  target:
+    image: nginx:alpine
+    container_name: ids_target
+    networks:
+      - ids_net
+
+  attacker:
+    image: alpine:latest
+    container_name: ids_attacker
+    volumes:
+      - ./attack_script.sh:/attack_script.sh:ro
+      - ./data:/data
+    command: >
+      /bin/sh -c "apk add --no-cache curl nmap hping3
+      --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing
+      && sleep infinity"
+    networks:
+      - ids_net
+
+  monitor:
+    image: alpine:latest
+    container_name: ids_monitor
+    depends_on:
+      - target
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./data:/data
+    network_mode: "service:target"
+    command: /bin/sh -c "apk add --no-cache tcpdump && tcpdump -i eth0 -U -w /data/capture.pcap"
+
+networks:
+  ids_net:
+    driver: bridge

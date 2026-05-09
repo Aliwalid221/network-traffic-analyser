@@ -1,0 +1,45 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-05-09-13-43-48
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1778334193.879214	FzLiju2rOfZcmELhH8	CrxgUz2CRs5h5oFls9	172.20.0.3	42552	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334194.094560	Fbekh22iy6XHbJtEJ1	CKV5fN3Trj39lQ6vf7	172.20.0.3	42564	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334194.310992	FD9aHC1JiPRX2HwUGb	Cwjbf21hi3G0pj69qd	172.20.0.3	42568	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334194.527102	FFqr3S1NiBsMnLrGfd	Cmi3uj2y8kTp4pNyi7	172.20.0.3	42580	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334194.742485	F05Z9siX3PGZKgg5d	C3Is8R23eMnF9WmEdj	172.20.0.3	42594	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334194.958181	Flgc9I2GHRmr7EkKZe	Cgw9oWMcAD3x06B1g	172.20.0.3	42606	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334195.173591	FLAcGB4xieBO5YHeh8	CcB7Iv1suZr327Hddi	172.20.0.3	42620	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334195.389036	FiZ0m1xDq434w5nKd	CC3fAnbdtjzEe25Y1	172.20.0.3	42634	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334195.605177	F04sT41e3KyDxHd6u3	CoSL4vD8AUjgmyurd	172.20.0.3	42646	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334195.823078	F9hjj6jw1sZ88i2w9	CVRlob4TgGhGbBAOY1	172.20.0.3	42650	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334196.038459	FYQMa6zfnmFwaP3e	CceXD34vJSQZEzKuo	172.20.0.3	42656	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334196.254942	F3W6OBYGDgz5vku7c	C9iHGXBw61JoKWZV3	172.20.0.3	42660	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334196.470761	FpNuT51ZEVil475Wu2	CaXJ5Q2BZwyWzGB7w8	172.20.0.3	42666	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334196.688370	FJ7GHs3tTVyDafqwY2	CxVSDz1JDQHIwiJ8Kh	172.20.0.3	42672	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334196.905647	FZQtET2dJoGBvTPUH9	CH8UWc1uemYCm4rQP7	172.20.0.3	42684	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334197.121332	Fog8QE4tunGCYAfn7c	C489Ru2z54HkpdlpVg	172.20.0.3	42700	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334197.337857	FTxwYt2gOretDDvkT3	CYkQu42DKK7ZP50WO7	172.20.0.3	42712	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334197.553959	F3Cdkd49YpJCJJcKk5	CVGZ832VTigSy3BFmi	172.20.0.3	42718	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334197.769350	FA4H123IJQbQj2gDAg	C2nexrqkngCPFDzOe	172.20.0.3	42734	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334197.986216	F5VcuZtJ3N8GPykZi	CRZQi24kJnek48UhH9	172.20.0.3	42748	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334198.202355	FL5AJz45Y3CsgWxXbi	CEaBdg22XmBH0hXus4	172.20.0.3	42750	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334198.418716	F4U5p54Y5uPUgbfl7k	C7zJbzDoPpJKbSC06	172.20.0.3	42762	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334198.635122	FM9c9h3dRLcsTKTqb6	CMHSUb1V02k5DMIaek	172.20.0.3	42768	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334198.850279	FXTplC3l7DXE2ilm48	Cjmoe82BTbmgx9p8v3	172.20.0.3	42780	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334199.065593	FLOP2XxqrpxUFnjS9	CUAdct1k4Wgvlz5uWk	172.20.0.3	42784	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334199.281299	FnVPD03pNCwmadmeXj	Cc4NtG2w6nigEc7Csd	172.20.0.3	42796	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334199.496645	Fs3zUQ1XAFNvBppkDk	CkGkXO1guN2NS3OEM3	172.20.0.3	42808	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334199.711899	FOHeRi1MkSyPqJ6s33	C1n9k32UBgOsGU3bb3	172.20.0.3	41848	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334199.927594	FEVwr62rIo8acXUsn4	CVimn02zCpntsx62G8	172.20.0.3	41854	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334200.143301	F1yVy9O0nUXzyHjae	CVEWM7e5BKRtVUJ5i	172.20.0.3	41870	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	896	896	0	0	F	-	-	-	-	-	-	-
+1778334203.365799	FsRg1e1IVQrQ843zF3	CVYeGY2gKY5IWEy812	172.20.0.3	41876	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+1778334203.580295	F75I9A3uXZW8GFHh73	CYTB161aJ8sF6TGfC	172.20.0.3	41880	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+1778334203.794743	FRcavJ2rXbtSnwX0na	CWxqTH2mCsMm8awD12	172.20.0.3	41896	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+1778334204.010661	FpNdpO1QS8ziDs1JT3	C28lDP2g2a1el48qRc	172.20.0.3	41910	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+1778334204.226521	FqQA5H3S7v12Ev0cnc	Cnsyyo47HxdRyw7hm6	172.20.0.3	41920	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+1778334204.441816	FpF9lGro9auIeEqy6	CsvUFK52uUnoPSQc	172.20.0.3	41934	172.20.0.2	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	153	153	0	0	F	-	-	-	-	-	-	-
+#close	2026-05-09-13-43-48

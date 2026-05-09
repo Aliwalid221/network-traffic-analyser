@@ -1,0 +1,18 @@
+[1 - Suricata-Main] 2026-05-09 13:43:48 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in USER mode
+[1 - Suricata-Main] 2026-05-09 13:43:48 Info: cpu: CPUs/cores online: 16
+[1 - Suricata-Main] 2026-05-09 13:43:48 Info: suricata: Setting engine mode to IDS mode by default
+[1 - Suricata-Main] 2026-05-09 13:43:48 Info: exception-policy: master exception-policy set to: auto
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: logopenfile: fast output device (regular) initialized: fast.log
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: logopenfile: stats output device (regular) initialized: stats.log
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: detect: 3 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 2 inspect application layer, 0 are decoder event only
+[12 - RX#01] 2026-05-09 13:43:49 Info: pcap: Starting file run for /data/capture.pcap
+[1 - Suricata-Main] 2026-05-09 13:43:49 Notice: threads: Threads created -> RX: 1 W: 16 FM: 1 FR: 1   Engine started.
+[12 - RX#01] 2026-05-09 13:43:49 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[12 - RX#01] 2026-05-09 13:43:49 Info: pcap: pcap file /data/capture.pcap end of file reached (pcap err code 0)
+[1 - Suricata-Main] 2026-05-09 13:43:49 Notice: suricata: Signal Received.  Stopping engine.
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: suricata: time elapsed 0.183s
+[12 - RX#01] 2026-05-09 13:43:49 Notice: pcap: read 1 file, 6037 packets, 379435 bytes
+[1 - Suricata-Main] 2026-05-09 13:43:49 Info: counters: Alerts: 3
